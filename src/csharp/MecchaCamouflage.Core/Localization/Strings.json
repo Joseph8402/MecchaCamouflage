@@ -1,6 +1,6 @@
 {
   "en": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Paint Settings",
     "settings.app": "App Settings",
     "brush.1.size": "Brush 1 size",
@@ -8,7 +8,7 @@
     "coverage.step": "Coverage step (texels)",
     "batch.limit": "Batch limit",
     "batch.pacing": "Batch pacing (ms)",
-    "auto.material": "Auto Detect",
+    "auto.material": "Auto Paint Match",
     "metallic": "Metallic",
     "roughness": "Roughness",
     "regions": "Regions",
@@ -87,10 +87,13 @@
     "toast.hotkey.unsupported": "Only F1-F24 are supported.",
     "toast.hotkey.duplicate": "{0} is already assigned.",
     "toast.editing.hotkey.blocked": "Finish or cancel settings edit before using hotkeys.",
-    "error.settings.not.saved": "Settings were not saved."
+    "error.settings.not.saved": "Settings were not saved.",
+    "auto.material.help": "Recommended: samples the current material so you can paint without tuning sliders.",
+    "hero.subtitle": "One-tap auto paint setup with smooth defaults.",
+    "hero.badge": "Auto paint ready"
   },
   "ja": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "ペイント設定",
     "settings.app": "アプリ設定",
     "brush.1.size": "ブラシ1サイズ",
@@ -180,7 +183,7 @@
     "error.settings.not.saved": "設定を保存できませんでした。"
   },
   "ko": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "페인트 설정",
     "settings.app": "앱 설정",
     "brush.1.size": "브러시 1 크기",
@@ -270,7 +273,7 @@
     "error.settings.not.saved": "설정을 저장하지 못했습니다."
   },
   "es": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Ajustes de pintura",
     "settings.app": "Ajustes de la aplicación",
     "brush.1.size": "Tamaño del pincel 1",
@@ -360,7 +363,7 @@
     "error.settings.not.saved": "No se pudieron guardar los ajustes."
   },
   "fr": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Réglages de peinture",
     "settings.app": "Réglages de l'application",
     "brush.1.size": "Taille du pinceau 1",
@@ -450,7 +453,7 @@
     "error.settings.not.saved": "Les paramètres n’ont pas été enregistrés."
   },
   "de": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Maleinstellungen",
     "settings.app": "App-Einstellungen",
     "brush.1.size": "Pinselgröße 1",
@@ -540,7 +543,7 @@
     "error.settings.not.saved": "Einstellungen wurden nicht gespeichert."
   },
   "pt-BR": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Configurações de pintura",
     "settings.app": "Configurações do app",
     "brush.1.size": "Tamanho do pincel 1",
@@ -630,7 +633,7 @@
     "error.settings.not.saved": "As configurações não foram salvas."
   },
   "zh-Hans": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "绘制设置",
     "settings.app": "应用设置",
     "brush.1.size": "画笔 1 大小",
@@ -720,7 +723,7 @@
     "error.settings.not.saved": "设置未保存。"
   },
   "zh-Hant": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "繪製設定",
     "settings.app": "應用程式設定",
     "brush.1.size": "筆刷 1 大小",
@@ -810,7 +813,7 @@
     "error.settings.not.saved": "設定未儲存。"
   },
   "ru": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Настройки покраски",
     "settings.app": "Настройки приложения",
     "brush.1.size": "Размер кисти 1",
@@ -900,7 +903,7 @@
     "error.settings.not.saved": "Настройки не сохранены."
   },
   "pl": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Ustawienia malowania",
     "settings.app": "Ustawienia aplikacji",
     "brush.1.size": "Rozmiar pędzla 1",
@@ -990,7 +993,7 @@
     "error.settings.not.saved": "Nie zapisano ustawień."
   },
   "tr": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Boya ayarları",
     "settings.app": "Uygulama ayarları",
     "brush.1.size": "Fırça 1 boyutu",
@@ -1080,7 +1083,7 @@
     "error.settings.not.saved": "Ayarlar kaydedilmedi."
   },
   "id": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Pengaturan paint",
     "settings.app": "Pengaturan app",
     "brush.1.size": "Ukuran kuas 1",
@@ -1170,7 +1173,7 @@
     "error.settings.not.saved": "Pengaturan tidak tersimpan."
   },
   "it": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Impostazioni pittura",
     "settings.app": "Impostazioni app",
     "brush.1.size": "Dimensione pennello 1",
@@ -1260,7 +1263,7 @@
     "error.settings.not.saved": "Impostazioni non salvate."
   },
   "nl": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Verfinstellingen",
     "settings.app": "App-instellingen",
     "brush.1.size": "Penseelgrootte 1",
@@ -1350,7 +1353,7 @@
     "error.settings.not.saved": "Instellingen zijn niet opgeslagen."
   },
   "vi": {
-    "app.title": "Meccha Camouflage",
+    "app.title": "AutoChameleon",
     "settings.paint": "Cài đặt sơn",
     "settings.app": "Cài đặt ứng dụng",
     "brush.1.size": "Cỡ cọ 1",

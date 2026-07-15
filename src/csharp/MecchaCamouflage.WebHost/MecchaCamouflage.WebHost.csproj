@@ -6,9 +6,8 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AssemblyName>meccha-camouflage</AssemblyName>
+    <AssemblyName>autochameleon</AssemblyName>
     <RootNamespace>MecchaCamouflage.WebHost</RootNamespace>
-    <ApplicationIcon>..\..\..\resources\app-icons\icon.ico</ApplicationIcon>
     <MecchaAppVersion Condition="'$(MecchaAppVersion)' == ''">dev</MecchaAppVersion>
     <MecchaResearchBuild Condition="'$(MecchaResearchBuild)' == ''">false</MecchaResearchBuild>
   </PropertyGroup>
@@ -38,10 +37,6 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <CopyToPublishDirectory>Never</CopyToPublishDirectory>
     </Content>
-    <Content Include="..\..\..\resources\app-icons\icon.ico" Link="web\icon.ico">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
-    </Content>
     <Content Include="..\..\..\resources\fonts\d-din\**\*" LinkBase="web\fonts\d-din">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <CopyToPublishDirectory>Never</CopyToPublishDirectory>
@@ -51,9 +46,6 @@
   <ItemGroup>
     <EmbeddedResource Include="web\**\*">
       <LogicalName>packaged/web/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
-    </EmbeddedResource>
-    <EmbeddedResource Include="..\..\..\resources\app-icons\icon.ico">
-      <LogicalName>packaged/web/icon.ico</LogicalName>
     </EmbeddedResource>
     <EmbeddedResource Include="..\..\..\resources\fonts\d-din\**\*">
       <LogicalName>packaged/web/fonts/d-din/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>

@@ -37,15 +37,11 @@ Resources that are packaged into the app live under `resources/`.
 
 ```text
 resources/
-  app-icons/
   mesh-profiles/
 ```
 
 `resources/mesh-profiles/` contains reviewed mesh profile JSON files that ship
 with the app. `make mesh` writes regenerated profiles there after game updates.
-
-`resources/app-icons/` contains app icon files used by the WebHost app and
-packaged WebView2 assets.
 
 ## Documentation Assets
 

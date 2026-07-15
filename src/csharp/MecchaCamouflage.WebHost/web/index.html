@@ -3,14 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Meccha Camouflage</title>
-  <link rel="icon" href="icon.ico">
+  <title>AutoChameleon</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="workspace">
     <section class="column">
       <section class="panel panel-fill corner-accent">
+        <div class="hero-strip">
+          <div>
+            <strong>AutoChameleon</strong>
+            <span data-i18n="hero.subtitle">One-tap auto paint setup with smooth defaults.</span>
+          </div>
+          <span class="hero-pill" data-i18n="hero.badge">Auto paint ready</span>
+        </div>
         <div class="panel-title">
           <span data-i18n="settings">Settings</span>
         </div>
@@ -55,7 +61,8 @@
             <div class="group-title" data-i18n="group.material">Material</div>
             <div class="setting-grid">
               <label class="field app-wide">
-                <span data-i18n="auto.material">Auto Detect</span>
+                <span data-i18n="auto.material">Auto Paint Match</span>
+                <small data-i18n="auto.material.help">Recommended: samples the current material so you can paint without tuning sliders.</small>
                 <div class="checkbox-row">
                   <input id="auto-material" class="setting-control" disabled type="checkbox">
                 </div>
