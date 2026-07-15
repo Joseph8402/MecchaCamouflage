@@ -47,7 +47,7 @@ public sealed class PaintSettings
     public RegionMode FrontRegionMode { get; set; } = RegionMode.Fill;
     public RegionMode SideRegionMode { get; set; } = RegionMode.Paint;
     public RegionMode BackRegionMode { get; set; } = RegionMode.Paint;
-    public bool AutoMaterial { get; set; } = false;
+    public bool AutoMaterial { get; set; } = true;
     public double Metallic { get; set; } = 0.0;
     public double Roughness { get; set; } = 1.0;
     public RgbColor FillColor { get; set; } = RgbColor.White;

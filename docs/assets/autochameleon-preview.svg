@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AutoChameleon app UI preview</title>
+  <desc id="desc">Faithful dark UI preview of the AutoChameleon desktop app showing settings, Auto Paint Match, logs, and footer status.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3a3a" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#1b1b1b"/>
+    </linearGradient>
+    <style>
+      .ui{font-family:"D-DIN","Segoe UI",Arial,sans-serif}.mono{font-family:"D-DIN",Consolas,monospace}.bg{fill:#131313}.panel{fill:#000;stroke:#5e5e5e;stroke-width:1.5}.surface{fill:#1b1b1b}.surface2{fill:#1f1f1f}.surface3{fill:#2a2a2a}.input{fill:#131313;stroke:#5e5e5e;stroke-width:1.5}.text{fill:#e2e2e2}.muted{fill:#a7a7a7}.primary{fill:#fff}.label{font-size:18px;font-weight:700;letter-spacing:.08em}.small{font-size:17px}.tiny{font-size:15px;font-weight:700}.buttonText{font-size:16px;font-weight:700}.log{font-size:18px}.hair{stroke:#5e5e5e;stroke-width:1.5}.whiteStroke{stroke:#fff;stroke-width:2}.disabled{opacity:.55}.ok{fill:#4fd16a}.warn{fill:#f1c40f}.err{fill:#ff6b6b}.radius{rx:10;ry:10}.radiusSmall{rx:7;ry:7}
+    </style>
+  </defs>
+
+  <rect class="bg" width="1600" height="900"/>
+
+  <!-- Workspace: mirrors .workspace two-column app layout with 16px padding and footer. -->
+  <g class="ui" transform="translate(16 16)">
+    <!-- Left settings panel -->
+    <g>
+      <rect class="panel" x="0" y="0" width="768" height="844" rx="10"/>
+      <path d="M0 -1 h12 M-1 0 v12" fill="none" stroke="#fff" stroke-width="2"/>
+      <rect x="1" y="1" width="766" height="83" rx="9" fill="url(#hero)"/>
+      <line class="hair" x1="0" y1="84" x2="768" y2="84"/>
+      <text class="text" x="16" y="34" font-size="30" font-weight="700">AutoChameleon</text>
+      <text class="muted small" x="16" y="62">One-tap auto paint setup with smooth defaults.</text>
+      <rect class="input" x="594" y="25" width="150" height="34" rx="17" fill="#2a2a2a"/>
+      <text class="text tiny" x="612" y="48">Auto paint ready</text>
+
+      <rect class="surface" x="1" y="85" width="766" height="36"/>
+      <line class="hair" x1="0" y1="121" x2="768" y2="121"/>
+      <text class="text label" x="12" y="109">SETTINGS</text>
+
+      <g transform="translate(12 139)">
+        <text class="muted label" x="0" y="0">GEOMETRY</text>
+        <!-- two-column geometry grid -->
+        <g transform="translate(0 14)">
+          <text class="muted tiny" x="0" y="14">Brush 1 size</text>
+          <line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">30</text>
+        </g>
+        <g transform="translate(382 14)">
+          <text class="muted tiny" x="0" y="14">Brush 2 size</text>
+          <line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">10</text>
+        </g>
+        <g transform="translate(0 88)">
+          <text class="muted tiny" x="0" y="14">Batch limit</text>
+          <line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">20</text>
+        </g>
+        <g transform="translate(382 88)">
+          <text class="muted tiny" x="0" y="14">Batch pacing (ms)</text>
+          <line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">50</text>
+        </g>
+      </g>
+
+      <g transform="translate(12 333)">
+        <text class="muted label" x="0" y="0">MATERIAL</text>
+        <text class="muted tiny" x="0" y="32">Auto Paint Match</text>
+        <text class="muted" x="0" y="53" font-size="15">Recommended: samples the current material so you can paint without tuning sliders.</text>
+        <rect class="input" x="0" y="66" width="24" height="24" rx="4"/><path d="M6 78 l5 6 l10 -13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="disabled" transform="translate(382 18)">
+          <text class="muted tiny" x="0" y="14">Metallic</text><line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">0</text>
+        </g>
+        <g class="disabled" transform="translate(382 92)">
+          <text class="muted tiny" x="0" y="14">Roughness</text><line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">1</text>
+        </g>
+      </g>
+
+      <g transform="translate(12 505)">
+        <text class="muted label" x="0" y="0">REGIONS</text>
+        <g transform="translate(0 22)">
+          <text class="muted tiny" x="0" y="19">Back</text>
+          <g transform="translate(72 0)">
+            <rect class="surface3 whiteStroke" x="0" y="0" width="218" height="26" rx="7"/><text class="text tiny" x="109" y="18" text-anchor="middle">Paint</text>
+            <rect class="surface2" x="224" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="333" y="18" text-anchor="middle">Fill</text>
+            <rect class="surface2" x="448" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="557" y="18" text-anchor="middle">Skip</text>
+          </g>
+        </g>
+        <g transform="translate(0 58)">
+          <text class="muted tiny" x="0" y="19">Sides</text>
+          <g transform="translate(72 0)">
+            <rect class="surface3 whiteStroke" x="0" y="0" width="218" height="26" rx="7"/><text class="text tiny" x="109" y="18" text-anchor="middle">Paint</text>
+            <rect class="surface2" x="224" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="333" y="18" text-anchor="middle">Fill</text>
+            <rect class="surface2" x="448" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="557" y="18" text-anchor="middle">Skip</text>
+          </g>
+        </g>
+        <g transform="translate(0 94)">
+          <text class="muted tiny" x="0" y="19">Front</text>
+          <g transform="translate(72 0)">
+            <rect class="surface2" x="0" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="109" y="18" text-anchor="middle">Paint</text>
+            <rect class="surface3 whiteStroke" x="224" y="0" width="218" height="26" rx="7"/><text class="text tiny" x="333" y="18" text-anchor="middle">Fill</text>
+            <rect class="surface2" x="448" y="0" width="218" height="26" rx="7" stroke="#5e5e5e"/><text class="muted tiny" x="557" y="18" text-anchor="middle">Skip</text>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(12 655)">
+        <text class="muted label" x="0" y="0">FILL</text>
+        <text class="muted tiny" x="0" y="32">Color</text>
+        <rect class="input" x="0" y="43" width="64" height="32" rx="7" fill="#ffffff"/>
+        <rect class="input" x="74" y="43" width="288" height="32" rx="7"/><text class="text tiny" x="88" y="64">#FFFFFF</text>
+        <g transform="translate(382 18)">
+          <text class="muted tiny" x="0" y="14">Metallic</text><line x1="0" y1="42" x2="258" y2="42" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect class="input" x="270" y="26" width="72" height="32" rx="7"/><text class="text tiny" x="309" y="48" text-anchor="middle">1</text>
+        </g>
+      </g>
+
+      <rect class="surface" x="1" y="735" width="766" height="66"/>
+      <line class="hair" x1="0" y1="735" x2="768" y2="735"/>
+      <text class="muted tiny" x="24" y="764">Language</text><rect class="input" x="24" y="774" width="280" height="32" rx="7"/><text class="text tiny" x="36" y="795">English</text><text class="muted tiny" x="283" y="795">▼</text>
+      <text class="muted tiny" x="326" y="764">Theme color</text><rect class="input" x="326" y="774" width="64" height="32" rx="7" fill="#ffffff"/><rect class="input" x="400" y="774" width="180" height="32" rx="7"/><text class="text tiny" x="412" y="795">#FFFFFF</text>
+      <text class="muted tiny" x="606" y="764">Always on top</text><rect class="input" x="606" y="782" width="18" height="18" rx="3"/><path d="M610 791 l4 5 l8 -10" fill="none" stroke="#fff" stroke-width="2"/>
+
+      <rect class="surface" x="1" y="801" width="766" height="42"/>
+      <line class="hair" x1="0" y1="801" x2="768" y2="801"/>
+      <g transform="translate(420 811)">
+        <rect class="surface2" x="0" y="0" width="76" height="32" rx="7" stroke="#5e5e5e"/><text class="text buttonText" x="38" y="22" text-anchor="middle">Reset</text>
+        <rect class="surface2" x="84" y="0" width="76" height="32" rx="7" stroke="#5e5e5e"/><text class="text buttonText" x="122" y="22" text-anchor="middle">Cancel</text>
+        <rect class="surface2" x="168" y="0" width="76" height="32" rx="7" stroke="#5e5e5e"/><text class="text buttonText" x="206" y="22" text-anchor="middle">Edit</text>
+        <rect x="252" y="0" width="76" height="32" rx="7" fill="#fff"/><text class="buttonText" x="290" y="22" fill="#000" text-anchor="middle">Save</text>
+      </g>
+    </g>
+
+    <!-- Right log panel -->
+    <g transform="translate(800 0)">
+      <rect class="panel" x="0" y="0" width="768" height="844" rx="10"/>
+      <rect class="surface" x="1" y="1" width="766" height="34" rx="9"/>
+      <line class="hair" x1="0" y1="35" x2="768" y2="35"/>
+      <g>
+        <text class="primary tiny" x="18" y="23">All</text><line x1="12" y1="34" x2="62" y2="34" stroke="#fff" stroke-width="2"/>
+        <text class="muted tiny" x="86" y="23">Info</text>
+        <text class="muted tiny" x="150" y="23">Warn</text>
+        <text class="muted tiny" x="224" y="23">Error</text>
+      </g>
+      <rect class="surface2" x="552" y="5" width="96" height="26" rx="7" stroke="#5e5e5e"/><text class="text tiny" x="600" y="23" text-anchor="middle">Open Logs</text>
+      <rect class="surface2" x="656" y="5" width="92" height="26" rx="7" stroke="#5e5e5e"/><text class="text tiny" x="702" y="23" text-anchor="middle">Copy All</text>
+      <rect x="1" y="36" width="766" height="807" fill="#0e0e0e" rx="0"/>
+      <g class="mono log">
+        <text class="muted" x="10" y="70">[12:04:18] AutoChameleon interface ready.</text>
+        <text class="ok" x="10" y="101">[12:04:19] Bridge connected to game process.</text>
+        <text class="text" x="10" y="132">[12:04:21] Auto Paint Match enabled.</text>
+        <text class="primary" x="10" y="163">[12:04:23] Paint route prepared: mesh-first paint.</text>
+        <text class="primary" x="10" y="194">[12:04:24] Progress: batch 12 / 20, ETA 00:03.</text>
+        <text class="text" x="10" y="225">[12:04:27] Paint completed.</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer mirrors fixed app footer. -->
+  <g class="ui">
+    <rect x="0" y="876" width="1600" height="24" fill="#0e0e0e"/>
+    <line class="hair" x1="0" y1="876" x2="1600" y2="876"/>
+    <text class="muted tiny mono" x="12" y="892">GAME PROCESS: <tspan class="ok">PenguinHotel-Win64-Shipping.exe</tspan> | BRIDGE: <tspan class="ok">Connected</tspan></text>
+    <text class="muted tiny mono" x="1375" y="892">License | GitHub | dev</text>
+  </g>
+</svg>

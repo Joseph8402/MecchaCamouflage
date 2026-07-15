@@ -10,7 +10,7 @@ public sealed class AppPaths
         var local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
         if (string.IsNullOrWhiteSpace(local))
             local = Path.GetTempPath();
-        RootDirectory = Path.Combine(local, "MecchaCamouflage");
+        RootDirectory = Path.Combine(local, "AutoChameleon");
         VersionsDirectory = Path.Combine(RootDirectory, "versions");
         VersionRoot = Path.Combine(VersionsDirectory, Version);
         ConfigDirectory = Path.Combine(VersionRoot, "config");

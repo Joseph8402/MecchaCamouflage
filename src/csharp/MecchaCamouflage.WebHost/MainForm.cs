@@ -12,8 +12,8 @@ public sealed class MainForm : Form
 {
     private const string EvergreenBootstrapperFileName = "MicrosoftEdgeWebview2Setup.exe";
     private const string ManualWebView2RuntimeUrl = "https://developer.microsoft.com/microsoft-edge/webview2/";
-    private const string WebUiHostName = "meccha.localhost";
-    private const string WebUiStartUri = "https://meccha.localhost/index.html";
+    private const string WebUiHostName = "autochameleon.localhost";
+    private const string WebUiStartUri = "https://autochameleon.localhost/index.html";
     private static readonly TimeSpan UiReadyTimeout = TimeSpan.FromSeconds(15);
     private const int HotkeyStart = 1;
     private const int HotkeyPreview = 2;
@@ -45,8 +45,7 @@ public sealed class MainForm : Form
     public MainForm(HostSession session)
     {
         this.session = session;
-        Text = "Meccha Camouflage";
-        Icon = LoadWindowIcon();
+        Text = "AutoChameleon";
         MinimumSize = new Size(960, 640);
         Width = (int)Math.Round(session.Settings.PanelWidth);
         Height = (int)Math.Round(session.Settings.PanelHeight);
@@ -201,7 +200,7 @@ public sealed class MainForm : Form
             if (!args.IsSuccess)
             {
                 await RecoverWebViewAsync(
-                    "The Meccha Camouflage interface could not load.",
+                    "The AutoChameleon interface could not load.",
                     new InvalidOperationException($"MC-WV-203 WebView2 navigation failed: {args.WebErrorStatus}"));
                 return;
             }
@@ -251,9 +250,9 @@ public sealed class MainForm : Form
             DiagnosticsState.SetLastCode("MC-WV-101", "Evergreen WebView2 Runtime is not installed");
             var install = MessageBox.Show(
                 this,
-                "Microsoft Edge WebView2 Runtime is required to start Meccha Camouflage.\n\n" +
+                "Microsoft Edge WebView2 Runtime is required to start AutoChameleon.\n\n" +
                 "Install it now? This small Microsoft bootstrapper needs an internet connection.",
-                "Meccha Camouflage",
+                "AutoChameleon",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Information);
             if (install != DialogResult.Yes)
@@ -414,7 +413,7 @@ public sealed class MainForm : Form
                 return;
             uiReadyTimeoutCancellation = null;
             await RecoverWebViewAsync(
-                "The Meccha Camouflage interface did not finish initializing.",
+                "The AutoChameleon interface did not finish initializing.",
                 new TimeoutException("MC-WV-204 Timed out waiting for the web interface uiReady signal."));
         }
         catch (OperationCanceledException)
@@ -465,7 +464,7 @@ public sealed class MainForm : Form
 
     private async Task HandleWebViewInitializationFailureAsync(Exception exception)
     {
-        await RecoverWebViewAsync("Meccha Camouflage could not start its WebView2 interface.", exception);
+        await RecoverWebViewAsync("AutoChameleon could not start its WebView2 interface.", exception);
     }
 
     private async Task RecoverWebViewAsync(string userMessage, Exception exception)
@@ -718,7 +717,7 @@ public sealed class MainForm : Form
         if (webReady)
             return;
         await RecoverWebViewAsync(
-            "The Meccha Camouflage interface failed while starting.",
+            "The AutoChameleon interface failed while starting.",
             new InvalidOperationException("MC-WV-205 " + detail));
     }
 
@@ -1031,14 +1030,6 @@ public sealed class MainForm : Form
     }
 
     private static int ColorRef(Color color) => color.R | (color.G << 8) | (color.B << 16);
-
-    private static Icon? LoadWindowIcon()
-    {
-        var packagedIcon = Path.Combine(AppContext.BaseDirectory, "web", "icon.ico");
-        if (File.Exists(packagedIcon))
-            return new Icon(packagedIcon);
-        return Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-    }
 
     private async Task PushSnapshotAsync()
     {

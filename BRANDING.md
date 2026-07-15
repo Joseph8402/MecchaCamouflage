@@ -1,9 +1,9 @@
 # Branding and Official Builds
 
-Meccha Camouflage, its icon, and release branding identify official builds from
+AutoChameleon and release branding identify official builds from
 the upstream project:
 
-https://github.com/acentrist/MecchaCamouflage
+https://github.com/acentrist/AutoChameleon
 
 Modified builds are allowed under the project license, but they must clearly
 identify themselves as modified or unofficial builds and must not imply

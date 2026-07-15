@@ -19,7 +19,7 @@ internal static class WebViewFailureDialog
     {
         using var dialog = new Form
         {
-            Text = "Meccha Camouflage",
+            Text = "AutoChameleon",
             StartPosition = FormStartPosition.CenterParent,
             FormBorderStyle = FormBorderStyle.FixedDialog,
             MinimizeBox = false,
